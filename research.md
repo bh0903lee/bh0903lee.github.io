@@ -63,7 +63,7 @@ predict, generate and explain.
   </p>
   <p class="basis">
     Grows out of a granted Korean patent
-    (<a href="{{ '/patents/#patent-t01' | relative_url }}">KR 10-3005917</a>).
+    (<a href="{{ '/cv/#patent-t01' | relative_url }}">KR 10-3005917</a>).
     Manuscript under review.
   </p>
 </div>
@@ -85,9 +85,9 @@ predict, generate and explain.
   </p>
   <p class="basis">
     First and corresponding author on all three papers. Granted Korean patent
-    (<a href="{{ '/patents/#patent-t04' | relative_url }}">KR 10-2968743</a>) and
+    (<a href="{{ '/cv/#patent-t04' | relative_url }}">KR 10-2968743</a>) and
     pending application
-    (<a href="{{ '/patents/#patent-t05' | relative_url }}">KR 10-2026-0021243</a>),
+    (<a href="{{ '/cv/#patent-t05' | relative_url }}">KR 10-2026-0021243</a>),
     both as first inventor. Led to the Korean MCI screening model under
     <a href="#technology-transfer">Technology transfer</a>.
   </p>
@@ -144,7 +144,7 @@ At Samsung Research (2019 – 2021), work covered demand and material-order
 forecasting evaluated through inventory simulation, a self-attention model for
 multi-touch advertising attribution, and self-supervised cross-domain
 recommendation, with a granted Korean patent on advertising engagement
-prediction (<a href="{{ '/patents/#patent-t06' | relative_url }}">KR 10-2900832</a>).
+prediction (<a href="{{ '/cv/#patent-t06' | relative_url }}">KR 10-2900832</a>).
 At ETRI, collaborative work covered clinical treatment-choice analysis,
 predictive coding for data-limited recognition, and classifiers that accept
 new features.
