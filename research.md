@@ -63,7 +63,7 @@ predict, generate and explain.
   </p>
   <p class="basis">
     Grows out of a granted Korean patent
-    (<a href="{{ '/cv/#patent-t01' | relative_url }}">KR 10-3005917</a>).
+    (<a href="{{ '/patents/#patent-t01' | relative_url }}">KR 10-3005917</a>).
     Manuscript under review.
   </p>
 </div>
@@ -85,11 +85,11 @@ predict, generate and explain.
   </p>
   <p class="basis">
     First and corresponding author on all three papers. Granted Korean patent
-    (<a href="{{ '/cv/#patent-t04' | relative_url }}">KR 10-2968743</a>) and
+    (<a href="{{ '/patents/#patent-t04' | relative_url }}">KR 10-2968743</a>) and
     pending application
-    (<a href="{{ '/cv/#patent-t05' | relative_url }}">KR 10-2026-0021243</a>),
+    (<a href="{{ '/patents/#patent-t05' | relative_url }}">KR 10-2026-0021243</a>),
     both as first inventor. Led to the Korean MCI screening model under
-    <a href="{{ '/projects/#technology-transfer' | relative_url }}">Projects</a>.
+    <a href="#technology-transfer">Technology transfer</a>.
   </p>
   {% include research-papers.html keys="P10,P01,P02,P12" %}
 </div>
@@ -121,12 +121,32 @@ predict, generate and explain.
   {% include research-papers.html keys="P09" %}
 </div>
 
+## Technology transfer and deployment {#technology-transfer}
+
+<div class="theme">
+  <p>
+    <strong>Korean speech-based MCI screening model</strong> (ETRI, 2024 –
+    2026). Primary developer of the classification model and lead contributor
+    to its field deployment, including a tablet screening app (2025) and an
+    interactive digital-human assessment system (2026). Transferred to two
+    companies in 2026. A field deployment, not a commercial service or clinical
+    validation; one part of a team project.
+  </p>
+  <p class="basis">
+    Demonstrated at IEEE ICASSP 2025 Show &amp; Tell; see
+    <a href="{{ '/publications/#demonstrations-and-other-contributions' | relative_url }}">Publications</a>.
+  </p>
+</div>
+
 ## Industrial and collaborative work
 
-At Samsung Research, inventory forecasts were evaluated by their effect on
-simulated ordering decisions. At ETRI, collaborative work covered clinical
-treatment-choice analysis, predictive coding for data-limited recognition, and classifiers that
-accept new features. Applied work and technology transfer are under
-[Projects]({{ '/projects/' | relative_url }}).
+At Samsung Research (2019 – 2021), work covered demand and material-order
+forecasting evaluated through inventory simulation, a self-attention model for
+multi-touch advertising attribution, and self-supervised cross-domain
+recommendation, with a granted Korean patent on advertising engagement
+prediction (<a href="{{ '/patents/#patent-t06' | relative_url }}">KR 10-2900832</a>).
+At ETRI, collaborative work covered clinical treatment-choice analysis,
+predictive coding for data-limited recognition, and classifiers that accept
+new features.
 
 {% include research-papers.html keys="P05,P06,P04" %}

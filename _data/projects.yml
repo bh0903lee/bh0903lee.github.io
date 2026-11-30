@@ -1,5 +1,5 @@
-# Research areas and industrial applications, described through personal
-# contributions rather than formal program titles or internal identifiers.
+# Projects listed in the Projects section of the web CV (cv.md). The
+# Projects tab was retired on 2026-12-01; descriptions/outputs are kept for reference.
 #
 #   outputs: public results that came out of the project. Each entry has
 #            `text` and an optional site-relative `url` (passed through
@@ -38,7 +38,7 @@
     - text: "Tablet app for MCI screening: prediction engine and field deployment (2025)"
       url: /cv/#technology-transfer
     - text: "Korean speech-based MCI model: field deployment and transfer to two companies (2026)"
-      url: /projects/#technology-transfer
+      url: /research/#technology-transfer
     - text: "IEEE ICASSP 2025 Show & Tell demonstration and DementiaBank Korean Kang Corpus (contributor)"
       url: /publications/#demonstrations-and-other-contributions
 

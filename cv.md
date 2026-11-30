@@ -82,7 +82,7 @@ corresponding author. Selected:
 
 {% include research-papers.html keys="P10,P11,P01,P02,P03" %}
 
-[Full list with summaries and key results →]({{ '/publications/' | relative_url }})
+[Full list with summaries →]({{ '/publications/' | relative_url }})
 
 ## Projects
 
@@ -91,14 +91,13 @@ corresponding author. Selected:
   <div class="row">
     <div class="row-when">{{ pr.period }}</div>
     <div class="row-what">
-      <p><a href="{{ '/projects/' | relative_url }}">{{ pr.name }}</a></p>
+      <p>{{ pr.name }}</p>
       <p class="sub">{{ pr.org }} &middot; {{ pr.role }}</p>
     </div>
   </div>
   {% endfor %}
 </div>
 
-[Descriptions, roles and outputs of each project →]({{ '/projects/' | relative_url }})
 
 ## Technology transfer and deployment {#technology-transfer}
 
@@ -108,7 +107,7 @@ corresponding author. Selected:
     <div class="row-what">
       <p><strong>Korean speech-based classification model for mild cognitive impairment (MCI) screening</strong>, ETRI</p>
       <p class="sub">Transferred to two companies under two technology-transfer agreements. Primary developer of the classification model and lead contributor to its field deployment (2024 – 2026); contributed to the transfer.</p>
-      <p class="sub"><a href="{{ '/projects/#technology-transfer' | relative_url }}">Details under Projects</a></p>
+      <p class="sub"><a href="{{ '/research/#technology-transfer' | relative_url }}">Details under Research</a></p>
     </div>
   </div>
   <div class="row">
@@ -132,40 +131,7 @@ corresponding author. Selected:
 Status as of September 2026. Within each section, entries are ordered by filing date, newest first
 (KR filing date for patent families; US filing date for additional co-inventor applications).
 
-<h3 class="patent-group-title">First-inventor patent families</h3>
-
-{% assign patent_families = site.data.patents | sort: "filing_date" | reverse %}
-{% for pt in patent_families %}
-<article class="patent-card" aria-labelledby="patent-{{ pt.key | downcase }}">
-  <header class="patent-header">
-    <h4 id="patent-{{ pt.key | downcase }}">{{ pt.topic | escape }}</h4>
-    <span class="patent-assignee">{{ pt.assignee | escape }}</span>
-  </header>
-  <div class="patent-records">
-  {% include patent-record.html country="KR" title=pt.title application=pt.filed status=pt.status_text links=pt.links %}
-  {%- if pt.us %}
-  {% include patent-record.html country="US" title=pt.us.title application=pt.us.application publication=pt.us.publication url=pt.us.url status=pt.us.status %}
-  {%- endif %}
-  {%- if pt.family %}
-  <p class="patent-meta patent-family">{% for f in pt.family %}{{ f | escape }}{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
-  {%- endif %}
-  </div>
-</article>
-{% endfor %}
-
-<h3 class="patent-group-title">Additional U.S. applications as co-inventor</h3>
-
-{% assign co_inventions = site.data.us_co_inventions | sort: "filing_date" | reverse %}
-{% for pt in co_inventions %}
-<article class="patent-card" aria-labelledby="co-patent-{{ forloop.index }}">
-  <header class="patent-header">
-    <h4 id="co-patent-{{ forloop.index }}">{{ pt.topic | escape }}</h4>
-  </header>
-  <div class="patent-records">
-  {% include patent-record.html country="US" title=pt.title application=pt.application filing_date=pt.filing_date publication=pt.publication url=pt.url status=pt.status %}
-  </div>
-</article>
-{% endfor %}
+{% include patent-list.html %}
 
 ## Presentations
 
