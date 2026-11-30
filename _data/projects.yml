@@ -12,11 +12,9 @@
   role: Encoder and tokenizer development, model evaluation
   current: true
   description: >-
-    Science-specific encoders and tokenizers are the focus of my current work,
-    with applications to drug discovery. I build model inputs, combine
-    sequence representations with 3D interaction features for protein–ligand
-    binding-affinity prediction, and evaluate how well the models generalize
-    beyond the proteins and molecules they were trained on.
+    Encoders and tokenizers for molecules and proteins, combining sequence and
+    3D interaction features for protein–ligand binding-affinity prediction and
+    testing generalization to unseen targets.
   outputs:
     - text: Ongoing work; no public outputs yet.
 
@@ -26,17 +24,15 @@
   my_period: "Jan 2024 - Aug 2026"
   role: Cognitive modelling, field deployment and model integration
   description: >-
-    This work combined research on Alzheimer's disease classification from
-    picture-description speech with applied development for mild cognitive
-    impairment (MCI) screening. I developed the graph-based and multimodal
-    methods and was the primary developer of the Korean speech-based MCI
-    classification model. I also integrated the model into an interactive
-    cognitive assessment system built around a digital human, developing its
-    user interface, real-time voice and session handling and server
-    integration, and managing system operation.
+    Graph-based and multimodal methods for Alzheimer's disease and MCI
+    assessment from speech; primary developer of the Korean speech-based MCI
+    model, which I integrated into a digital-human assessment system (UI,
+    real-time voice and server) and operated in field deployment.
   outputs:
-    - text: "Two first- and corresponding-author papers in Scientific Reports (2025)"
-      url: /publications/#p01
+    - text: "Three first- and corresponding-author papers in Scientific Reports (2025 – 2026)"
+      url: /publications/#p10
+    - text: "Co-authored paper on the community screening and reminiscence-dialogue modules (Frontiers in Digital Health, 2026)"
+      url: /publications/#p12
     - text: "Granted Korean patent on vision-language and graph-based cognitive assessment (KR 10-2968743, first inventor); U.S. application published"
       url: /cv/#patent-t04
     - text: "Korean patent application on multimodal foundation models for neurological disorders (2026)"
@@ -54,11 +50,9 @@
   my_period: "Aug 2021 - Dec 2023"
   role: Temporal modelling, model development and analysis
   description: >-
-    I developed burst- and memory-aware temporal point-process models and
-    contributed to classifiers for dynamic environments. Clinical collaborations
-    involved model development and analysis with domain specialists, including
-    work on treatment-choice interpretation using clinical and socioeconomic
-    data.
+    Burst- and memory-aware temporal point-process models, classifiers for
+    dynamic environments, and clinical collaborations on treatment-choice
+    modelling.
   outputs:
     - text: "Burst and Memory-aware Transformer (Frontiers in Computational Neuroscience, 2023; first and corresponding author)"
       url: /publications/#p03
@@ -75,12 +69,9 @@
   my_period: "Mar 2019 - Jul 2021"
   role: Staff Engineer
   description: >-
-    At Samsung Research, I developed demand and material-order forecasting models,
-    evaluating order predictions through inventory simulations that accounted
-    for overstock and shortages. In advertising and recommendation, I led
-    development of a self-attention model for multi-touch advertising
-    attribution, working with colleagues who handled the data engineering, and
-    designed a self-supervised architecture for cross-domain recommendation.
+    Demand and material-order forecasting evaluated through inventory
+    simulation; led a self-attention model for multi-touch advertising
+    attribution; designed a self-supervised cross-domain recommender.
   outputs:
     - text: "Granted Korean patent on advertising engagement prediction (KR 10-2900832, first inventor); PCT application published"
       url: /cv/#patent-t06

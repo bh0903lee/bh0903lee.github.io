@@ -3,22 +3,36 @@ awards:
     text: IEEE Access Exceptional Reviewer
 
 reviewing:
-  - journal: Journal of Big Data
+  - journal: "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring"
     years: "2025"
-  - journal: The Journal of Supercomputing
-    years: "2025"
-  - journal: Nonlinear Dynamics
-    years: "2025"
-  - journal: Multimedia Systems
-    years: "2025"
-  - journal: Wireless Networks
-    years: "2025, 2026"
-  - journal: Scientific Reports
-    years: "2025"
-  - journal: Journal of King Saud University - Computer and Information Sciences
+  - journal: "Data & Policy"
     years: "2026"
-  - journal: IEEE Access
+  - journal: "Discover Artificial Intelligence"
+    years: "2026"
+  - journal: "Discover Internet of Things"
+    years: "2026"
+  - journal: "IEEE Access"
+    years: "2025, 2026"
+  - journal: "IET Biometrics"
+    years: "2026"
+  - journal: "International Journal of Machine Learning and Cybernetics"
+    years: "2026"
+  - journal: "Journal of Big Data"
     years: "2025"
+  - journal: "Journal of King Saud University - Computer and Information Sciences"
+    years: "2026"
+  - journal: "Multimedia Systems"
+    years: "2025"
+  - journal: "Nonlinear Dynamics"
+    years: "2025"
+  - journal: "Pattern Recognition"
+    years: "2026"
+  - journal: "Scientific Reports"
+    years: "2025"
+  - journal: "The Journal of Supercomputing"
+    years: "2025, 2026"
+  - journal: "Wireless Networks"
+    years: "2025, 2026"
 
 teaching:
   - term: Spring 2012

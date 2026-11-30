@@ -6,13 +6,8 @@ permalink: /projects/
 description: Applied research and development projects of Byounghwa Lee at ETRI and Samsung Research, with their publications, patents and technology transfer.
 ---
 
-Selected research and development projects at ETRI and Samsung Research, each
-with the publications, patents and other outputs it produced. The Korean
-speech-based model for mild cognitive impairment screening, which I developed
-and which was transferred to two companies in 2026, is described under
-[Technology transfer](#technology-transfer). Graduate research is described
-under [Research]({{ '/research/' | relative_url }}) and
-[Publications]({{ '/publications/' | relative_url }}).
+Selected projects at ETRI and Samsung Research, with their outputs. Graduate
+research is under [Research]({{ '/research/' | relative_url }}).
 
 ## Research and applications
 
@@ -42,18 +37,14 @@ under [Research]({{ '/research/' | relative_url }}) and
   <p class="card-meta">ETRI &middot; 2024 – 2026</p>
   <p class="card-role"><strong>Role:</strong> Primary developer of the classification model; lead contributor to field deployment; contributor to the technology transfer</p>
   <p>
-    I was the primary developer of the Korean speech-based classification model
-    for mild cognitive impairment (MCI) screening, and led its integration into
-    an interactive assessment system for field deployment. In 2026 the model was
-    transferred to two companies under two technology-transfer agreements, to
-    which I contributed as the model's developer. The deployment was a field
-    deployment rather than a commercial service or a clinical validation, and
-    this entry describes my part of a team project.
+    Korean speech-based MCI screening model, deployed in the field and
+    transferred to two companies in 2026. A field deployment, not a commercial
+    service or clinical validation; my part of a team project.
   </p>
   <div class="card-outputs">
     <strong>Related</strong>
     <ul>
-      <li><a href="{{ '/publications/#p01' | relative_url }}">Research papers on multimodal cognitive assessment (Scientific Reports, 2025 – 2026)</a></li>
+      <li><a href="{{ '/publications/#p01' | relative_url }}">Research papers on multimodal cognitive assessment (2025 – 2026)</a></li>
       <li><a href="{{ '/publications/#demonstrations-and-other-contributions' | relative_url }}">IEEE ICASSP 2025 Show &amp; Tell demonstration of the screening system</a></li>
       <li><a href="{{ '/cv/#technology-transfer' | relative_url }}">Technology transfer entry on the CV</a></li>
     </ul>

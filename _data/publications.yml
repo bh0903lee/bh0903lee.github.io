@@ -4,6 +4,42 @@
 #   type:    journal | conference
 #   role:    short description of the author role, shown as a tag
 #   authors: full author list in publication order
+#   summary: one-sentence TL;DR (what was done and the main takeaway).
+#            No accuracy figures on the site.
+
+- key: P12
+  title: "Speech-based MCI screening and photo-driven reminiscence dialogue modules toward an integrated community cognitive health platform"
+  authors:
+    - Byung Ok Kang
+    - Byounghwa Lee
+    - Hwa Jeon Song
+    - Young-Jin Park
+  venue: Frontiers in Digital Health
+  type: journal
+  year: 2026
+  date: 2026-11-24
+  doi: 10.3389/fdgth.2026.1953356
+  role: Co-author
+  summary: >-
+    Two modules for a community cognitive-health platform: Korean speech-based
+    MCI screening, field-tested with community participants, and
+    vision-language reminiscence dialogue about historical photographs.
+
+- key: P11
+  title: "Internal temporal conditioning of selective state-space models for event-time prediction: a controlled evaluation"
+  authors:
+    - Byounghwa Lee
+    - Hwa Jeon Song
+  venue: IEEE Access
+  type: journal
+  year: 2026
+  date: 2026-11-13
+  doi: 10.1109/ACCESS.2026.3753575
+  role: First author
+  summary: >-
+    A controlled test of injecting burstiness and memory statistics inside a
+    selective state-space (Mamba) event-time model: internal conditioning
+    compensates for missing input statistics rather than adding to adequate ones.
 
 - key: P10
   title: "Simultaneous multi-task assessment of five neurological language disorders via cross-corpus multimodal learning"
@@ -18,19 +54,9 @@
   doi: 10.1038/s41598-026-76495-9
   role: First and corresponding author
   summary: >-
-    Trains one model jointly on five TalkBank corpora to classify aphasia,
-    Alzheimer's disease, mild cognitive impairment, traumatic brain injury,
-    right hemisphere damage and healthy controls from spontaneous speech,
-    fusing text, acoustic and demographic inputs through Q-Former
-    cross-attention, with auxiliary heads for aphasia severity, similar-patient
-    retrieval and longitudinal progression.
-  finding: >-
-    The unified model outperformed all baselines, and ablations attributed
-    most of the gain to cross-modal attention fusion and class-balanced
-    sampling. The learned representation separated mild cognitive impairment
-    from controls even though their raw speech features were nearly
-    identical, and paralinguistic cues were among the top discriminators.
-    Transfer to a disorder absent from training remained difficult.
+    One model trained on five speech corpora assesses five neurological
+    language disorders at once; cross-modal attention and class-balanced
+    sampling drive most of the gain.
 
 - key: P01
   title: "Multimodal Alzheimer's disease recognition from image, text and audio"
@@ -46,15 +72,9 @@
   doi: 10.1038/s41598-025-14998-7
   role: First and corresponding author
   summary: >-
-    Builds an image-sentence bipartite graph with a vision-language model and
-    fuses the resulting GCN representation with text and speech encoders
-    through co-attention, then analyses each modality's contribution.
-  finding: >-
-    On the ADReSSo benchmark, fusing the graph with text and audio through
-    co-attention improved mean accuracy over the graph alone; most of the
-    gain came from co-attention across modalities, and adding audio was not
-    beneficial in every configuration. Results are for an English
-    picture-description benchmark, not a clinical validation.
+    Fuses an image–sentence graph with text and audio through co-attention
+    for Alzheimer's disease recognition; most of the gain comes from
+    co-attention, not from adding audio.
 
 - key: P02
   title: "Alzheimer's disease recognition using graph neural network by leveraging image-text similarity from vision language model"
@@ -70,14 +90,9 @@
   doi: 10.1038/s41598-024-82597-z
   role: First and corresponding author
   summary: >-
-    Represents picture regions and spoken sentences in a shared vision-language
-    space and classifies participants from the similarity-weighted bipartite
-    graph, with ablations on the relational structure.
-  finding: >-
-    On the ADReSSo benchmark, the graph built from image-text similarity
-    supported Alzheimer's disease classification on its own, and removing
-    the image-text relations lowered mean accuracy, indicating that the
-    relational structure itself carries diagnostic signal.
+    A graph of picture regions and spoken sentences, built from
+    vision-language similarity, recognises Alzheimer's disease; the relational
+    structure itself carries diagnostic signal.
 
 - key: P03
   title: "Burst and Memory-aware Transformer: capturing temporal heterogeneity"
@@ -93,13 +108,8 @@
   doi: 10.3389/fncom.2023.1292842
   role: First and corresponding author
   summary: >-
-    Embeds burstiness and memory statistics into a Transformer temporal point
-    process and tests where explicit temporal heterogeneity helps next-event
-    time prediction.
-  finding: >-
-    Burst and memory statistics improved next-event time prediction mainly
-    where temporal heterogeneity was strong; against a matched ablation the
-    gain held on all but one of the real-world datasets.
+    Adds burstiness and memory statistics to a Transformer point process; they
+    help next-event prediction mainly where temporal heterogeneity is strong.
 
 - key: P04
   title: "Latent-Variable Classifiers Based on Total Correlation for Dynamic Environments"
@@ -115,9 +125,8 @@
   doi: 10.1109/ICTC58733.2023.10393699
   role: Co-author
   summary: >-
-    Couples total-correlation latent variables with existing classifiers so
-    that models can absorb newly arriving features without revisiting past raw
-    data.
+    Total-correlation latent variables let existing classifiers absorb newly
+    arriving features without revisiting past data.
 
 - key: P05
   title: "Explainable ML models for a deeper insight on treatment decision for localized prostate cancer"
@@ -139,9 +148,8 @@
   doi: 10.1038/s41598-023-38162-1
   role: Co-author
   summary: >-
-    Combines registry and regional health-resource data to model observed
-    treatment choices for localized prostate cancer, using SHAP to examine how
-    clinical and socioeconomic factors interact.
+    Explainable models of registry and regional data show how clinical and
+    socioeconomic factors shape treatment choice for localized prostate cancer.
 
 - key: P06
   title: "Brain-inspired Predictive Coding Improves the Performance of Machine Challenging Tasks"
@@ -158,8 +166,8 @@
   doi: 10.3389/fncom.2022.1062678
   role: Co-author
   summary: >-
-    Applies predictive-coding learning to incremental, long-tailed and
-    few-shot recognition, with comparisons against backpropagation-based learning.
+    Predictive-coding learning applied to incremental, long-tailed and
+    few-shot recognition, compared with backpropagation.
 
 - key: P07
   title: "Copula-based algorithm for generating bursty time series"
@@ -175,9 +183,8 @@
   doi: 10.1103/PhysRevE.100.022307
   role: Co-author
   summary: >-
-    Uses a Farlie-Gumbel-Morgenstern copula to generate event sequences with a
-    prescribed inter-event time distribution and a prescribed memory
-    coefficient within the correlation range allowed by the construction.
+    A copula-based algorithm generates bursty event sequences with a prescribed
+    inter-event time distribution and memory.
 
 - key: P08
   title: "Hierarchical burst model for complex bursty dynamics"
@@ -192,14 +199,9 @@
   doi: 10.1103/PhysRevE.98.022316
   role: First author
   summary: >-
-    Proposes a hierarchical generative model in which one mechanism accounts
-    for the inter-event time distribution, the autocorrelation and the burst
-    size distribution at once.
-  finding: >-
-    The relation between the inter-event time exponent and the
-    autocorrelation exponent (alpha + gamma = 2) still holds when successive
-    intervals are correlated, and burst sizes follow a stretched-exponential
-    rather than a power-law distribution.
+    One hierarchical mechanism reproduces inter-event times, autocorrelation and
+    burst sizes together; the scaling relation α + γ = 2 survives correlated
+    intervals.
 
 - key: P09
   title: "Analysis on the urban street network of Korea: Connections between topology and meta-information"
@@ -213,10 +215,5 @@
   doi: 10.1016/j.physa.2017.12.131
   role: First author
   summary: >-
-    Analyses the street networks of 22 Korean cities through centrality
-    measures, planning regularity and population-road length scaling, and
-    relates the structural groups to urban meta-information.
-  finding: >-
-    Cities grouped by the inequality of their centrality measures shared
-    demographic and planning characteristics, and population-road-length
-    scaling differed between urban and urban-rural cities.
+    Street networks of 22 Korean cities: grouping cities by centrality
+    inequality reveals shared demographic and planning traits.
