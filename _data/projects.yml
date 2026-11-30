@@ -15,8 +15,6 @@
     Encoders and tokenizers for molecules and proteins, combining sequence and
     3D interaction features for protein–ligand binding-affinity prediction and
     testing generalization to unseen targets.
-  outputs:
-    - text: Ongoing work; no public outputs yet.
 
 - name: Speech and multimodal learning for cognitive assessment
   org: ETRI

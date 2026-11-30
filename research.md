@@ -38,7 +38,7 @@ predict, generate and explain.
     3D structure for protein–ligand binding-affinity prediction, with a focus on
     generalization to unseen targets.
   </p>
-  <p class="basis">ETRI, since 2026. Ongoing; no results published yet.</p>
+  <p class="basis">ETRI, since 2026. Ongoing.</p>
 </div>
 
 <div class="theme" id="current-event-sequences">
@@ -50,7 +50,7 @@ predict, generate and explain.
   <p class="basis">
     Builds on the Burst and Memory-aware Transformer (2023) and patent
     applications on time-series pattern prediction. One study published in
-    <em>IEEE Access</em> (2026); another under review.
+    <em>IEEE Access</em> (2026); two more under review.
   </p>
   {% include research-papers.html keys="P11" %}
 </div>
@@ -121,20 +121,11 @@ predict, generate and explain.
   {% include research-papers.html keys="P09" %}
 </div>
 
-## Research directions
-
-My program asks what can be learned from a complex system's structure and
-observations, and what further observation or computation would tell competing
-explanations apart. The near-term focus is the event-sequence and
-constraint-aware graph work, extended next toward representation learning for
-scientific data and, in the longer term, toward cost-aware sequential
-experimental design.
-
 ## Industrial and collaborative work
 
-At Samsung Research I evaluated inventory forecasts by their effect on
-simulated ordering decisions. Collaborations covered clinical treatment-choice
-analysis, predictive coding for data-limited recognition, and classifiers that
+At Samsung Research, inventory forecasts were evaluated by their effect on
+simulated ordering decisions. At ETRI, collaborative work covered clinical
+treatment-choice analysis, predictive coding for data-limited recognition, and classifiers that
 accept new features. Applied work and technology transfer are under
 [Projects]({{ '/projects/' | relative_url }}).
 
