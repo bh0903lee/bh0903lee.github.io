@@ -21,14 +21,14 @@ featured_publications: [P10, P11, P01, P02, P03]
   </div>
 </div>
 
-I am a Senior Researcher at the Electronics and Telecommunications Research
-Institute (ETRI). I received my B.S. (2012) and Ph.D. (2019) in physics from
-Pohang University of Science and Technology (POSTECH), where my doctoral work
-addressed the statistical physics of complex systems. Before joining ETRI in
-2021, I was a Staff Engineer at Samsung Research, Samsung Electronics.
+Senior Researcher at the Electronics and Telecommunications Research
+Institute (ETRI) since 2021, and previously a Staff Engineer at Samsung
+Research, Samsung Electronics. B.S. (2012) and Ph.D. (2019) in physics from
+Pohang University of Science and Technology (POSTECH), with doctoral work on
+the statistical physics of complex systems.
 
-I work on machine learning for scientific, clinical and industrial data,
-drawing on statistical physics and complex systems. My research asks how the
+My research applies machine learning to scientific, clinical and industrial
+data, drawing on statistical physics and complex systems. It asks how the
 structure of a system, the timing of its events, the relations among its parts
 and the modalities in which it is observed, can be turned into models that
 predict, generate and explain. My current work develops science-specialized

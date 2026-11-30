@@ -35,7 +35,7 @@
   year: 2026
   date: 2026-11-13
   doi: 10.1109/ACCESS.2026.3753575
-  role: First author
+  role: First and corresponding author
   summary: >-
     A controlled test of injecting burstiness and memory statistics inside a
     selective state-space (Mamba) event-time model: internal conditioning

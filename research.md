@@ -6,8 +6,9 @@ permalink: /research/
 description: Research by Byounghwa Lee on AI for science and complex systems, graph learning and constrained generation, event-sequence learning, and multimodal cognitive assessment.
 ---
 
-I build machine-learning models for scientific, clinical and industrial data,
-drawing on statistical physics and complex systems: how a system's structure,
+My research builds machine-learning models for scientific, clinical and
+industrial data on a basis of statistical physics and complex systems, asking
+how a system's structure,
 event timing, relations and observed modalities can be turned into models that
 predict, generate and explain.
 
@@ -124,9 +125,9 @@ predict, generate and explain.
 
 My program asks what can be learned from a complex system's structure and
 observations, and what further observation or computation would tell competing
-explanations apart. I will first continue the event-sequence and
-constraint-aware graph work, extend both toward representation learning for
-scientific data, and in the longer term move to cost-aware sequential
+explanations apart. The near-term focus is the event-sequence and
+constraint-aware graph work, extended next toward representation learning for
+scientific data and, in the longer term, toward cost-aware sequential
 experimental design.
 
 ## Industrial and collaborative work
