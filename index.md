@@ -2,7 +2,7 @@
 layout: default
 title: Home
 permalink: /
-featured_publications: [P10, P11, P01, P02, P03]
+featured_publications: [P10, P11, P01, P02]
 ---
 
 <div class="hero">
